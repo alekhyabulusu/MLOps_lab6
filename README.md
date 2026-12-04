@@ -291,7 +291,7 @@ python -m tuning --strategy random
 
 Hyperband determines its own number of trials based on its resource allocation strategy.
 
-The full experiment may take a considerable amount of time depending on the hardware, selected hyperparameters and early stopping behavior.
+On an Apple Silicon Mac, the full experiment takes approximately 45 minutes. Execution time may vary depending on hardware and available computational resources.
 
 ## Expected Output
 
@@ -333,7 +333,7 @@ The quick experiment generates its outputs under the corresponding quick-mode di
 | `logs/` | TensorBoard experiment logs |
 | `search/` | Intermediate hyperparameter tuning artifacts |
 
-Intermediate tuning checkpoints can be excluded from GitHub to reduce repository size. They are regenerated when the experiment is executed.
+The reported experimental results are available in `results/cifar10/full/20261203T205303324314Z/`. Intermediate tuning checkpoints are excluded from the repository to reduce its size and are regenerated during execution.
 
 ## Experimental Results
 
