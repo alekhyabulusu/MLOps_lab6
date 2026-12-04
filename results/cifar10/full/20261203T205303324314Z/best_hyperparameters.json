@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "filters": 32,
+    "units": 128,
+    "dropout": 0.2,
+    "activation": "relu",
+    "learning_rate": 0.001
+  },
+  "hyperband": {
+    "filters": 128,
+    "units": 128,
+    "dropout": 0.3,
+    "activation": "relu",
+    "learning_rate": 0.001
+  },
+  "random": {
+    "filters": 128,
+    "units": 128,
+    "dropout": 0.3,
+    "activation": "relu",
+    "learning_rate": 0.001
+  }
+}
